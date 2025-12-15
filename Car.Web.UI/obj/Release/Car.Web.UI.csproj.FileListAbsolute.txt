@@ -1,0 +1,81 @@
+F:\临时\汽车美容维修服务门店销售管理系统\carservice\Car.Web.UI\bin\Release\Car.Web.UI.dll
+F:\临时\汽车美容维修服务门店销售管理系统\carservice\Car.Web.UI\bin\Release\Car.Web.UI.pdb
+F:\临时\汽车美容维修服务门店销售管理系统\carservice\Car.Web.UI\bin\Release\Car.BLL.dll
+F:\临时\汽车美容维修服务门店销售管理系统\carservice\Car.Web.UI\bin\Release\Car.Common.dll
+F:\临时\汽车美容维修服务门店销售管理系统\carservice\Car.Web.UI\bin\Release\Car.Model.dll
+F:\临时\汽车美容维修服务门店销售管理系统\carservice\Car.Web.UI\bin\Release\Car.DAL.dll
+F:\临时\汽车美容维修服务门店销售管理系统\carservice\Car.Web.UI\bin\Release\Car.DBUtility.dll
+F:\临时\汽车美容维修服务门店销售管理系统\carservice\Car.Web.UI\bin\Release\Car.BLL.pdb
+F:\临时\汽车美容维修服务门店销售管理系统\carservice\Car.Web.UI\bin\Release\Car.Common.pdb
+F:\临时\汽车美容维修服务门店销售管理系统\carservice\Car.Web.UI\bin\Release\Car.Model.pdb
+F:\临时\汽车美容维修服务门店销售管理系统\carservice\Car.Web.UI\bin\Release\Car.DAL.pdb
+F:\临时\汽车美容维修服务门店销售管理系统\carservice\Car.Web.UI\bin\Release\Car.DBUtility.pdb
+F:\临时\汽车美容维修服务门店销售管理系统\carservice\Car.Web.UI\obj\Release\Car.Web.UI.csprojResolveAssemblyReference.cache
+F:\临时\汽车美容维修服务门店销售管理系统\carservice\Car.Web.UI\obj\Release\Car.Web.UI.dll
+F:\临时\汽车美容维修服务门店销售管理系统\carservice\Car.Web.UI\obj\Release\Car.Web.UI.pdb
+F:\临时\汽车美容维修服务门店销售管理系统\src\Car.Web.UI\bin\Release\Car.Web.UI.dll
+F:\临时\汽车美容维修服务门店销售管理系统\src\Car.Web.UI\bin\Release\Car.Web.UI.pdb
+F:\临时\汽车美容维修服务门店销售管理系统\src\Car.Web.UI\bin\Release\Car.BLL.dll
+F:\临时\汽车美容维修服务门店销售管理系统\src\Car.Web.UI\bin\Release\Car.Common.dll
+F:\临时\汽车美容维修服务门店销售管理系统\src\Car.Web.UI\bin\Release\Car.Model.dll
+F:\临时\汽车美容维修服务门店销售管理系统\src\Car.Web.UI\bin\Release\Car.DAL.dll
+F:\临时\汽车美容维修服务门店销售管理系统\src\Car.Web.UI\bin\Release\Car.DBUtility.dll
+F:\临时\汽车美容维修服务门店销售管理系统\src\Car.Web.UI\bin\Release\Car.BLL.pdb
+F:\临时\汽车美容维修服务门店销售管理系统\src\Car.Web.UI\bin\Release\Car.Common.pdb
+F:\临时\汽车美容维修服务门店销售管理系统\src\Car.Web.UI\bin\Release\Car.Model.pdb
+F:\临时\汽车美容维修服务门店销售管理系统\src\Car.Web.UI\bin\Release\Car.DAL.pdb
+F:\临时\汽车美容维修服务门店销售管理系统\src\Car.Web.UI\bin\Release\Car.DBUtility.pdb
+F:\临时\汽车美容维修服务门店销售管理系统\src\Car.Web.UI\obj\Release\Car.Web.UI.csprojResolveAssemblyReference.cache
+F:\临时\汽车美容维修服务门店销售管理系统\src\Car.Web.UI\obj\Release\Car.Web.UI.dll
+F:\临时\汽车美容维修服务门店销售管理系统\src\Car.Web.UI\obj\Release\Car.Web.UI.pdb
+D:\闲鱼\11-25 45的汽车汽修\汽车维修管理系统\Car.Web.UI\bin\Release\Car.Web.UI.dll
+D:\闲鱼\11-25 45的汽车汽修\汽车维修管理系统\Car.Web.UI\bin\Release\Car.Web.UI.pdb
+D:\闲鱼\11-25 45的汽车汽修\汽车维修管理系统\Car.Web.UI\bin\Release\Car.BLL.dll
+D:\闲鱼\11-25 45的汽车汽修\汽车维修管理系统\Car.Web.UI\bin\Release\Car.Common.dll
+D:\闲鱼\11-25 45的汽车汽修\汽车维修管理系统\Car.Web.UI\bin\Release\Car.Model.dll
+D:\闲鱼\11-25 45的汽车汽修\汽车维修管理系统\Car.Web.UI\bin\Release\Car.DAL.dll
+D:\闲鱼\11-25 45的汽车汽修\汽车维修管理系统\Car.Web.UI\bin\Release\Car.DBUtility.dll
+D:\闲鱼\11-25 45的汽车汽修\汽车维修管理系统\Car.Web.UI\bin\Release\Car.BLL.pdb
+D:\闲鱼\11-25 45的汽车汽修\汽车维修管理系统\Car.Web.UI\bin\Release\Car.Common.pdb
+D:\闲鱼\11-25 45的汽车汽修\汽车维修管理系统\Car.Web.UI\bin\Release\Car.Model.pdb
+D:\闲鱼\11-25 45的汽车汽修\汽车维修管理系统\Car.Web.UI\bin\Release\Car.DAL.pdb
+D:\闲鱼\11-25 45的汽车汽修\汽车维修管理系统\Car.Web.UI\bin\Release\Car.DBUtility.pdb
+D:\闲鱼\11-25 45的汽车汽修\汽车维修管理系统\Car.Web.UI\obj\Release\Car.Web.UI.csproj.AssemblyReference.cache
+D:\闲鱼\11-25 45的汽车汽修\汽车维修管理系统\Car.Web.UI\obj\Release\Car.Web.UI.csproj.CoreCompileInputs.cache
+D:\闲鱼\11-25 45的汽车汽修\汽车维修管理系统\Car.Web.UI\obj\Release\Car.Web.UI.csproj.CopyComplete
+D:\闲鱼\11-25 45的汽车汽修\汽车维修管理系统\Car.Web.UI\obj\Release\Car.Web.UI.dll
+D:\闲鱼\11-25 45的汽车汽修\汽车维修管理系统\Car.Web.UI\obj\Release\Car.Web.UI.pdb
+D:\2333331233\汽车维修管理系统\Car.Web.UI\bin\Release\Car.Web.UI.dll
+D:\2333331233\汽车维修管理系统\Car.Web.UI\bin\Release\Car.Web.UI.pdb
+D:\2333331233\汽车维修管理系统\Car.Web.UI\bin\Release\Car.BLL.dll
+D:\2333331233\汽车维修管理系统\Car.Web.UI\bin\Release\Car.Common.dll
+D:\2333331233\汽车维修管理系统\Car.Web.UI\bin\Release\Car.Model.dll
+D:\2333331233\汽车维修管理系统\Car.Web.UI\bin\Release\Car.DAL.dll
+D:\2333331233\汽车维修管理系统\Car.Web.UI\bin\Release\Car.DBUtility.dll
+D:\2333331233\汽车维修管理系统\Car.Web.UI\bin\Release\Car.BLL.pdb
+D:\2333331233\汽车维修管理系统\Car.Web.UI\bin\Release\Car.Common.pdb
+D:\2333331233\汽车维修管理系统\Car.Web.UI\bin\Release\Car.Model.pdb
+D:\2333331233\汽车维修管理系统\Car.Web.UI\bin\Release\Car.DAL.pdb
+D:\2333331233\汽车维修管理系统\Car.Web.UI\bin\Release\Car.DBUtility.pdb
+D:\2333331233\汽车维修管理系统\Car.Web.UI\obj\Release\Car.Web.UI.csproj.AssemblyReference.cache
+D:\2333331233\汽车维修管理系统\Car.Web.UI\obj\Release\Car.Web.UI.csproj.CoreCompileInputs.cache
+D:\2333331233\汽车维修管理系统\Car.Web.UI\obj\Release\Car.Web.UI.csproj.Up2Date
+D:\2333331233\汽车维修管理系统\Car.Web.UI\obj\Release\Car.Web.UI.dll
+D:\2333331233\汽车维修管理系统\Car.Web.UI\obj\Release\Car.Web.UI.pdb
+D:\2433331215\汽车维修管理系统\Car.Web.UI\bin\Release\Car.Web.UI.dll
+D:\2433331215\汽车维修管理系统\Car.Web.UI\bin\Release\Car.Web.UI.pdb
+D:\2433331215\汽车维修管理系统\Car.Web.UI\bin\Release\Car.BLL.dll
+D:\2433331215\汽车维修管理系统\Car.Web.UI\bin\Release\Car.Common.dll
+D:\2433331215\汽车维修管理系统\Car.Web.UI\bin\Release\Car.Model.dll
+D:\2433331215\汽车维修管理系统\Car.Web.UI\bin\Release\Car.DAL.dll
+D:\2433331215\汽车维修管理系统\Car.Web.UI\bin\Release\Car.DBUtility.dll
+D:\2433331215\汽车维修管理系统\Car.Web.UI\bin\Release\Car.BLL.pdb
+D:\2433331215\汽车维修管理系统\Car.Web.UI\bin\Release\Car.Common.pdb
+D:\2433331215\汽车维修管理系统\Car.Web.UI\bin\Release\Car.Model.pdb
+D:\2433331215\汽车维修管理系统\Car.Web.UI\bin\Release\Car.DAL.pdb
+D:\2433331215\汽车维修管理系统\Car.Web.UI\bin\Release\Car.DBUtility.pdb
+D:\2433331215\汽车维修管理系统\Car.Web.UI\obj\Release\Car.Web.UI.csproj.AssemblyReference.cache
+D:\2433331215\汽车维修管理系统\Car.Web.UI\obj\Release\Car.Web.UI.csproj.CoreCompileInputs.cache
+D:\2433331215\汽车维修管理系统\Car.Web.UI\obj\Release\Car.Web.UI.csproj.Up2Date
+D:\2433331215\汽车维修管理系统\Car.Web.UI\obj\Release\Car.Web.UI.dll
+D:\2433331215\汽车维修管理系统\Car.Web.UI\obj\Release\Car.Web.UI.pdb

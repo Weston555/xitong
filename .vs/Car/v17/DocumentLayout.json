@@ -1,0 +1,292 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\2433331215\\\u6C7D\u8F66\u7EF4\u4FEE\u7BA1\u7406\u7CFB\u7EDF\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{FF56DDBA-0DA3-4D13-9E34-4CE90FDAB8AF}|Car.Web\\Car.Web.csproj|D:\\2433331215\\\u6C7D\u8F66\u7EF4\u4FEE\u7BA1\u7406\u7CFB\u7EDF\\car.web\\admin\\center.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{FF56DDBA-0DA3-4D13-9E34-4CE90FDAB8AF}|Car.Web\\Car.Web.csproj|solutionrelative:car.web\\admin\\center.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FF56DDBA-0DA3-4D13-9E34-4CE90FDAB8AF}|Car.Web\\Car.Web.csproj|d:\\2433331215\\\u6C7D\u8F66\u7EF4\u4FEE\u7BA1\u7406\u7CFB\u7EDF\\car.web\\admin\\center.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FF56DDBA-0DA3-4D13-9E34-4CE90FDAB8AF}|Car.Web\\Car.Web.csproj|solutionrelative:car.web\\admin\\center.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FF56DDBA-0DA3-4D13-9E34-4CE90FDAB8AF}|Car.Web\\Car.Web.csproj|d:\\2433331215\\\u6C7D\u8F66\u7EF4\u4FEE\u7BA1\u7406\u7CFB\u7EDF\\car.web\\admin\\index.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{FF56DDBA-0DA3-4D13-9E34-4CE90FDAB8AF}|Car.Web\\Car.Web.csproj|solutionrelative:car.web\\admin\\index.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FF56DDBA-0DA3-4D13-9E34-4CE90FDAB8AF}|Car.Web\\Car.Web.csproj|d:\\2433331215\\\u6C7D\u8F66\u7EF4\u4FEE\u7BA1\u7406\u7CFB\u7EDF\\car.web\\admin\\index.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FF56DDBA-0DA3-4D13-9E34-4CE90FDAB8AF}|Car.Web\\Car.Web.csproj|solutionrelative:car.web\\admin\\index.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FF56DDBA-0DA3-4D13-9E34-4CE90FDAB8AF}|Car.Web\\Car.Web.csproj|D:\\2433331215\\\u6C7D\u8F66\u7EF4\u4FEE\u7BA1\u7406\u7CFB\u7EDF\\car.web\\admin\\login.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FF56DDBA-0DA3-4D13-9E34-4CE90FDAB8AF}|Car.Web\\Car.Web.csproj|solutionrelative:car.web\\admin\\login.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FF56DDBA-0DA3-4D13-9E34-4CE90FDAB8AF}|Car.Web\\Car.Web.csproj|D:\\2433331215\\\u6C7D\u8F66\u7EF4\u4FEE\u7BA1\u7406\u7CFB\u7EDF\\car.web\\admin\\login.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{FF56DDBA-0DA3-4D13-9E34-4CE90FDAB8AF}|Car.Web\\Car.Web.csproj|solutionrelative:car.web\\admin\\login.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FF56DDBA-0DA3-4D13-9E34-4CE90FDAB8AF}|Car.Web\\Car.Web.csproj|D:\\2433331215\\\u6C7D\u8F66\u7EF4\u4FEE\u7BA1\u7406\u7CFB\u7EDF\\car.web\\admin\\cost\\costlist.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{FF56DDBA-0DA3-4D13-9E34-4CE90FDAB8AF}|Car.Web\\Car.Web.csproj|solutionrelative:car.web\\admin\\cost\\costlist.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FF56DDBA-0DA3-4D13-9E34-4CE90FDAB8AF}|Car.Web\\Car.Web.csproj|D:\\2433331215\\\u6C7D\u8F66\u7EF4\u4FEE\u7BA1\u7406\u7CFB\u7EDF\\car.web\\admin\\customer\\list.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{FF56DDBA-0DA3-4D13-9E34-4CE90FDAB8AF}|Car.Web\\Car.Web.csproj|solutionrelative:car.web\\admin\\customer\\list.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FF56DDBA-0DA3-4D13-9E34-4CE90FDAB8AF}|Car.Web\\Car.Web.csproj|D:\\2433331215\\\u6C7D\u8F66\u7EF4\u4FEE\u7BA1\u7406\u7CFB\u7EDF\\car.web\\tools\\admin_ajax.ashx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FF56DDBA-0DA3-4D13-9E34-4CE90FDAB8AF}|Car.Web\\Car.Web.csproj|solutionrelative:car.web\\tools\\admin_ajax.ashx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FF56DDBA-0DA3-4D13-9E34-4CE90FDAB8AF}|Car.Web\\Car.Web.csproj|D:\\2433331215\\\u6C7D\u8F66\u7EF4\u4FEE\u7BA1\u7406\u7CFB\u7EDF\\car.web\\index.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{FF56DDBA-0DA3-4D13-9E34-4CE90FDAB8AF}|Car.Web\\Car.Web.csproj|solutionrelative:car.web\\index.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FF56DDBA-0DA3-4D13-9E34-4CE90FDAB8AF}|Car.Web\\Car.Web.csproj|D:\\2433331215\\\u6C7D\u8F66\u7EF4\u4FEE\u7BA1\u7406\u7CFB\u7EDF\\car.web\\admin\\cartype\\edit.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{FF56DDBA-0DA3-4D13-9E34-4CE90FDAB8AF}|Car.Web\\Car.Web.csproj|solutionrelative:car.web\\admin\\cartype\\edit.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FF56DDBA-0DA3-4D13-9E34-4CE90FDAB8AF}|Car.Web\\Car.Web.csproj|D:\\2433331215\\\u6C7D\u8F66\u7EF4\u4FEE\u7BA1\u7406\u7CFB\u7EDF\\car.web\\admin\\customer\\edit.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{FF56DDBA-0DA3-4D13-9E34-4CE90FDAB8AF}|Car.Web\\Car.Web.csproj|solutionrelative:car.web\\admin\\customer\\edit.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A7D64CA4-89A3-4957-AC19-E2CC3500B583}|Car.BLL\\Car.BLL.csproj|D:\\2433331215\\\u6C7D\u8F66\u7EF4\u4FEE\u7BA1\u7406\u7CFB\u7EDF\\car.bll\\cartype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A7D64CA4-89A3-4957-AC19-E2CC3500B583}|Car.BLL\\Car.BLL.csproj|solutionrelative:car.bll\\cartype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FF56DDBA-0DA3-4D13-9E34-4CE90FDAB8AF}|Car.Web\\Car.Web.csproj|D:\\2433331215\\\u6C7D\u8F66\u7EF4\u4FEE\u7BA1\u7406\u7CFB\u7EDF\\car.web\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{FF56DDBA-0DA3-4D13-9E34-4CE90FDAB8AF}|Car.Web\\Car.Web.csproj|solutionrelative:car.web\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FF56DDBA-0DA3-4D13-9E34-4CE90FDAB8AF}|Car.Web\\Car.Web.csproj|D:\\2433331215\\\u6C7D\u8F66\u7EF4\u4FEE\u7BA1\u7406\u7CFB\u7EDF\\car.web\\admin\\cost\\print.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{FF56DDBA-0DA3-4D13-9E34-4CE90FDAB8AF}|Car.Web\\Car.Web.csproj|solutionrelative:car.web\\admin\\cost\\print.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C8D005F9-D0EA-4852-81ED-163F55BE3D0D}|Car.Web.UI\\Car.Web.UI.csproj|D:\\2433331215\\\u6C7D\u8F66\u7EF4\u4FEE\u7BA1\u7406\u7CFB\u7EDF\\car.web.ui\\managepage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C8D005F9-D0EA-4852-81ED-163F55BE3D0D}|Car.Web.UI\\Car.Web.UI.csproj|solutionrelative:car.web.ui\\managepage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "center.aspx.cs",
+              "DocumentMoniker": "D:\\2433331215\\\u6C7D\u8F66\u7EF4\u4FEE\u7BA1\u7406\u7CFB\u7EDF\\Car.Web\\admin\\center.aspx.cs",
+              "RelativeDocumentMoniker": "Car.Web\\admin\\center.aspx.cs",
+              "ToolTip": "D:\\2433331215\\\u6C7D\u8F66\u7EF4\u4FEE\u7BA1\u7406\u7CFB\u7EDF\\Car.Web\\admin\\center.aspx.cs",
+              "RelativeToolTip": "Car.Web\\admin\\center.aspx.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAA1wCgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T05:57:16.356Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "index.aspx.cs",
+              "DocumentMoniker": "D:\\2433331215\\\u6C7D\u8F66\u7EF4\u4FEE\u7BA1\u7406\u7CFB\u7EDF\\Car.Web\\admin\\index.aspx.cs",
+              "RelativeDocumentMoniker": "Car.Web\\admin\\index.aspx.cs",
+              "ToolTip": "D:\\2433331215\\\u6C7D\u8F66\u7EF4\u4FEE\u7BA1\u7406\u7CFB\u7EDF\\Car.Web\\admin\\index.aspx.cs",
+              "RelativeToolTip": "Car.Web\\admin\\index.aspx.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAIwB8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T05:48:55.329Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "login.aspx.cs",
+              "DocumentMoniker": "D:\\2433331215\\\u6C7D\u8F66\u7EF4\u4FEE\u7BA1\u7406\u7CFB\u7EDF\\Car.Web\\admin\\login.aspx.cs",
+              "RelativeDocumentMoniker": "Car.Web\\admin\\login.aspx.cs",
+              "ToolTip": "D:\\2433331215\\\u6C7D\u8F66\u7EF4\u4FEE\u7BA1\u7406\u7CFB\u7EDF\\Car.Web\\admin\\login.aspx.cs",
+              "RelativeToolTip": "Car.Web\\admin\\login.aspx.cs",
+              "ViewState": "AgIAADcAAAAAAAAAAAAgwFcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-01T06:11:28.644Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "costlist.aspx",
+              "DocumentMoniker": "D:\\2433331215\\\u6C7D\u8F66\u7EF4\u4FEE\u7BA1\u7406\u7CFB\u7EDF\\Car.Web\\admin\\cost\\costlist.aspx",
+              "RelativeDocumentMoniker": "Car.Web\\admin\\cost\\costlist.aspx",
+              "ToolTip": "D:\\2433331215\\\u6C7D\u8F66\u7EF4\u4FEE\u7BA1\u7406\u7CFB\u7EDF\\Car.Web\\admin\\cost\\costlist.aspx",
+              "RelativeToolTip": "Car.Web\\admin\\cost\\costlist.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2024-11-27T04:35:37.123Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "center.aspx",
+              "DocumentMoniker": "D:\\2433331215\\\u6C7D\u8F66\u7EF4\u4FEE\u7BA1\u7406\u7CFB\u7EDF\\Car.Web\\admin\\center.aspx",
+              "RelativeDocumentMoniker": "Car.Web\\admin\\center.aspx",
+              "ToolTip": "D:\\2433331215\\\u6C7D\u8F66\u7EF4\u4FEE\u7BA1\u7406\u7CFB\u7EDF\\Car.Web\\admin\\center.aspx",
+              "RelativeToolTip": "Car.Web\\admin\\center.aspx",
+              "LogicalView": "7651a702-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2024-11-27T04:34:57.813Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "index.aspx",
+              "DocumentMoniker": "D:\\2433331215\\\u6C7D\u8F66\u7EF4\u4FEE\u7BA1\u7406\u7CFB\u7EDF\\Car.Web\\admin\\index.aspx",
+              "RelativeDocumentMoniker": "Car.Web\\admin\\index.aspx",
+              "ToolTip": "D:\\2433331215\\\u6C7D\u8F66\u7EF4\u4FEE\u7BA1\u7406\u7CFB\u7EDF\\Car.Web\\admin\\index.aspx",
+              "RelativeToolTip": "Car.Web\\admin\\index.aspx",
+              "LogicalView": "7651a702-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2024-11-26T04:33:21.328Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "login.aspx",
+              "DocumentMoniker": "D:\\2433331215\\\u6C7D\u8F66\u7EF4\u4FEE\u7BA1\u7406\u7CFB\u7EDF\\Car.Web\\admin\\login.aspx",
+              "RelativeDocumentMoniker": "Car.Web\\admin\\login.aspx",
+              "ToolTip": "D:\\2433331215\\\u6C7D\u8F66\u7EF4\u4FEE\u7BA1\u7406\u7CFB\u7EDF\\Car.Web\\admin\\login.aspx",
+              "RelativeToolTip": "Car.Web\\admin\\login.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2024-11-26T04:33:21.024Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "list.aspx",
+              "DocumentMoniker": "D:\\2433331215\\\u6C7D\u8F66\u7EF4\u4FEE\u7BA1\u7406\u7CFB\u7EDF\\Car.Web\\admin\\customer\\list.aspx",
+              "RelativeDocumentMoniker": "Car.Web\\admin\\customer\\list.aspx",
+              "ToolTip": "D:\\2433331215\\\u6C7D\u8F66\u7EF4\u4FEE\u7BA1\u7406\u7CFB\u7EDF\\Car.Web\\admin\\customer\\list.aspx",
+              "RelativeToolTip": "Car.Web\\admin\\customer\\list.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2024-11-27T04:35:27.784Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "admin_ajax.ashx.cs",
+              "DocumentMoniker": "D:\\2433331215\\\u6C7D\u8F66\u7EF4\u4FEE\u7BA1\u7406\u7CFB\u7EDF\\Car.Web\\tools\\admin_ajax.ashx.cs",
+              "RelativeDocumentMoniker": "Car.Web\\tools\\admin_ajax.ashx.cs",
+              "ToolTip": "D:\\2433331215\\\u6C7D\u8F66\u7EF4\u4FEE\u7BA1\u7406\u7CFB\u7EDF\\Car.Web\\tools\\admin_ajax.ashx.cs",
+              "RelativeToolTip": "Car.Web\\tools\\admin_ajax.ashx.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAF0AAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-01T05:56:38.09Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "index.aspx",
+              "DocumentMoniker": "D:\\2433331215\\\u6C7D\u8F66\u7EF4\u4FEE\u7BA1\u7406\u7CFB\u7EDF\\Car.Web\\index.aspx",
+              "RelativeDocumentMoniker": "Car.Web\\index.aspx",
+              "ToolTip": "D:\\2433331215\\\u6C7D\u8F66\u7EF4\u4FEE\u7BA1\u7406\u7CFB\u7EDF\\Car.Web\\index.aspx",
+              "RelativeToolTip": "Car.Web\\index.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2024-11-26T04:33:22.803Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "edit.aspx",
+              "DocumentMoniker": "D:\\2433331215\\\u6C7D\u8F66\u7EF4\u4FEE\u7BA1\u7406\u7CFB\u7EDF\\Car.Web\\admin\\cartype\\edit.aspx",
+              "RelativeDocumentMoniker": "Car.Web\\admin\\cartype\\edit.aspx",
+              "ToolTip": "D:\\2433331215\\\u6C7D\u8F66\u7EF4\u4FEE\u7BA1\u7406\u7CFB\u7EDF\\Car.Web\\admin\\cartype\\edit.aspx",
+              "RelativeToolTip": "Car.Web\\admin\\cartype\\edit.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2024-11-27T04:35:46.93Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "cartype.cs",
+              "DocumentMoniker": "D:\\2433331215\\\u6C7D\u8F66\u7EF4\u4FEE\u7BA1\u7406\u7CFB\u7EDF\\Car.BLL\\cartype.cs",
+              "RelativeDocumentMoniker": "Car.BLL\\cartype.cs",
+              "ToolTip": "D:\\2433331215\\\u6C7D\u8F66\u7EF4\u4FEE\u7BA1\u7406\u7CFB\u7EDF\\Car.BLL\\cartype.cs",
+              "RelativeToolTip": "Car.BLL\\cartype.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-27T04:34:48.06Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "edit.aspx",
+              "DocumentMoniker": "D:\\2433331215\\\u6C7D\u8F66\u7EF4\u4FEE\u7BA1\u7406\u7CFB\u7EDF\\Car.Web\\admin\\customer\\edit.aspx",
+              "RelativeDocumentMoniker": "Car.Web\\admin\\customer\\edit.aspx",
+              "ToolTip": "D:\\2433331215\\\u6C7D\u8F66\u7EF4\u4FEE\u7BA1\u7406\u7CFB\u7EDF\\Car.Web\\admin\\customer\\edit.aspx",
+              "RelativeToolTip": "Car.Web\\admin\\customer\\edit.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2024-11-27T04:35:19.419Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "print.aspx",
+              "DocumentMoniker": "D:\\2433331215\\\u6C7D\u8F66\u7EF4\u4FEE\u7BA1\u7406\u7CFB\u7EDF\\Car.Web\\admin\\cost\\print.aspx",
+              "RelativeDocumentMoniker": "Car.Web\\admin\\cost\\print.aspx",
+              "ToolTip": "D:\\2433331215\\\u6C7D\u8F66\u7EF4\u4FEE\u7BA1\u7406\u7CFB\u7EDF\\Car.Web\\admin\\cost\\print.aspx",
+              "RelativeToolTip": "Car.Web\\admin\\cost\\print.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2024-11-26T04:33:21.326Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Web.config",
+              "DocumentMoniker": "D:\\2433331215\\\u6C7D\u8F66\u7EF4\u4FEE\u7BA1\u7406\u7CFB\u7EDF\\Car.Web\\Web.config",
+              "RelativeDocumentMoniker": "Car.Web\\Web.config",
+              "ToolTip": "D:\\2433331215\\\u6C7D\u8F66\u7EF4\u4FEE\u7BA1\u7406\u7CFB\u7EDF\\Car.Web\\Web.config",
+              "RelativeToolTip": "Car.Web\\Web.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2024-11-26T04:33:23.009Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "ManagePage.cs",
+              "DocumentMoniker": "D:\\2433331215\\\u6C7D\u8F66\u7EF4\u4FEE\u7BA1\u7406\u7CFB\u7EDF\\Car.Web.UI\\ManagePage.cs",
+              "RelativeDocumentMoniker": "Car.Web.UI\\ManagePage.cs",
+              "ToolTip": "D:\\2433331215\\\u6C7D\u8F66\u7EF4\u4FEE\u7BA1\u7406\u7CFB\u7EDF\\Car.Web.UI\\ManagePage.cs",
+              "RelativeToolTip": "Car.Web.UI\\ManagePage.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-26T04:33:23.017Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

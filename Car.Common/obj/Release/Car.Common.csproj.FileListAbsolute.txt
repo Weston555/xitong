@@ -1,0 +1,20 @@
+F:\临时\汽车美容维修服务门店销售管理系统\carservice\Car.Common\bin\Release\Car.Common.dll
+F:\临时\汽车美容维修服务门店销售管理系统\carservice\Car.Common\bin\Release\Car.Common.pdb
+F:\临时\汽车美容维修服务门店销售管理系统\carservice\Car.Common\obj\Release\Car.Common.dll
+F:\临时\汽车美容维修服务门店销售管理系统\carservice\Car.Common\obj\Release\Car.Common.pdb
+F:\临时\汽车美容维修服务门店销售管理系统\src\Car.Common\bin\Release\Car.Common.dll
+F:\临时\汽车美容维修服务门店销售管理系统\src\Car.Common\bin\Release\Car.Common.pdb
+F:\临时\汽车美容维修服务门店销售管理系统\src\Car.Common\obj\Release\Car.Common.dll
+F:\临时\汽车美容维修服务门店销售管理系统\src\Car.Common\obj\Release\Car.Common.pdb
+D:\闲鱼\11-25 45的汽车汽修\汽车维修管理系统\Car.Common\bin\Release\Car.Common.dll
+D:\闲鱼\11-25 45的汽车汽修\汽车维修管理系统\Car.Common\bin\Release\Car.Common.pdb
+D:\闲鱼\11-25 45的汽车汽修\汽车维修管理系统\Car.Common\obj\Release\Car.Common.csproj.AssemblyReference.cache
+D:\闲鱼\11-25 45的汽车汽修\汽车维修管理系统\Car.Common\obj\Release\Car.Common.csproj.CoreCompileInputs.cache
+D:\闲鱼\11-25 45的汽车汽修\汽车维修管理系统\Car.Common\obj\Release\Car.Common.dll
+D:\闲鱼\11-25 45的汽车汽修\汽车维修管理系统\Car.Common\obj\Release\Car.Common.pdb
+D:\2433331215\汽车维修管理系统\Car.Common\bin\Release\Car.Common.dll
+D:\2433331215\汽车维修管理系统\Car.Common\bin\Release\Car.Common.pdb
+D:\2433331215\汽车维修管理系统\Car.Common\obj\Release\Car.Common.csproj.AssemblyReference.cache
+D:\2433331215\汽车维修管理系统\Car.Common\obj\Release\Car.Common.csproj.CoreCompileInputs.cache
+D:\2433331215\汽车维修管理系统\Car.Common\obj\Release\Car.Common.dll
+D:\2433331215\汽车维修管理系统\Car.Common\obj\Release\Car.Common.pdb

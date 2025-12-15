@@ -1,0 +1,16 @@
+D:\工作\carservice\Car.DBUtility\bin\Debug\Car.DBUtility.dll
+D:\工作\carservice\Car.DBUtility\bin\Debug\Car.DBUtility.pdb
+D:\工作\carservice\Car.DBUtility\bin\Debug\Car.Common.dll
+D:\工作\carservice\Car.DBUtility\bin\Debug\Car.Common.pdb
+D:\工作\carservice\Car.DBUtility\obj\Debug\Car.DBUtility.dll
+D:\工作\carservice\Car.DBUtility\obj\Debug\Car.DBUtility.pdb
+D:\工作\carservice\Car.DBUtility\obj\Debug\Car.DBUtility.csprojResolveAssemblyReference.cache
+D:\2333331233\汽车维修管理系统\Car.DBUtility\bin\Debug\Car.DBUtility.dll
+D:\2333331233\汽车维修管理系统\Car.DBUtility\bin\Debug\Car.DBUtility.pdb
+D:\2333331233\汽车维修管理系统\Car.DBUtility\bin\Debug\Car.Common.dll
+D:\2333331233\汽车维修管理系统\Car.DBUtility\bin\Debug\Car.Common.pdb
+D:\2333331233\汽车维修管理系统\Car.DBUtility\obj\Debug\Car.DBUtility.csprojAssemblyReference.cache
+D:\2333331233\汽车维修管理系统\Car.DBUtility\obj\Debug\Car.DBUtility.csproj.CoreCompileInputs.cache
+D:\2333331233\汽车维修管理系统\Car.DBUtility\obj\Debug\Car.DBUtility.csproj.CopyComplete
+D:\2333331233\汽车维修管理系统\Car.DBUtility\obj\Debug\Car.DBUtility.dll
+D:\2333331233\汽车维修管理系统\Car.DBUtility\obj\Debug\Car.DBUtility.pdb

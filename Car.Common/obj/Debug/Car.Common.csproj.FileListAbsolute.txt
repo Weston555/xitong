@@ -1,0 +1,10 @@
+D:\工作\carservice\Car.Common\bin\Debug\Car.Common.dll
+D:\工作\carservice\Car.Common\bin\Debug\Car.Common.pdb
+D:\工作\carservice\Car.Common\obj\Debug\Car.Common.dll
+D:\工作\carservice\Car.Common\obj\Debug\Car.Common.pdb
+D:\2333331233\汽车维修管理系统\Car.Common\bin\Debug\Car.Common.dll
+D:\2333331233\汽车维修管理系统\Car.Common\bin\Debug\Car.Common.pdb
+D:\2333331233\汽车维修管理系统\Car.Common\obj\Debug\Car.Common.csprojAssemblyReference.cache
+D:\2333331233\汽车维修管理系统\Car.Common\obj\Debug\Car.Common.csproj.CoreCompileInputs.cache
+D:\2333331233\汽车维修管理系统\Car.Common\obj\Debug\Car.Common.dll
+D:\2333331233\汽车维修管理系统\Car.Common\obj\Debug\Car.Common.pdb

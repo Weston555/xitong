@@ -1,0 +1,39 @@
+F:\临时\汽车美容维修服务门店销售管理系统\carservice\Car.DBUtility\bin\Release\Car.DBUtility.dll
+F:\临时\汽车美容维修服务门店销售管理系统\carservice\Car.DBUtility\bin\Release\Car.DBUtility.pdb
+F:\临时\汽车美容维修服务门店销售管理系统\carservice\Car.DBUtility\bin\Release\Car.Common.dll
+F:\临时\汽车美容维修服务门店销售管理系统\carservice\Car.DBUtility\bin\Release\Car.Common.pdb
+F:\临时\汽车美容维修服务门店销售管理系统\carservice\Car.DBUtility\obj\Release\Car.DBUtility.dll
+F:\临时\汽车美容维修服务门店销售管理系统\carservice\Car.DBUtility\obj\Release\Car.DBUtility.pdb
+F:\临时\汽车美容维修服务门店销售管理系统\src\Car.DBUtility\bin\Release\Car.DBUtility.dll
+F:\临时\汽车美容维修服务门店销售管理系统\src\Car.DBUtility\bin\Release\Car.DBUtility.pdb
+F:\临时\汽车美容维修服务门店销售管理系统\src\Car.DBUtility\bin\Release\Car.Common.dll
+F:\临时\汽车美容维修服务门店销售管理系统\src\Car.DBUtility\bin\Release\Car.Common.pdb
+F:\临时\汽车美容维修服务门店销售管理系统\src\Car.DBUtility\obj\Release\Car.DBUtility.dll
+F:\临时\汽车美容维修服务门店销售管理系统\src\Car.DBUtility\obj\Release\Car.DBUtility.pdb
+D:\闲鱼\11-25 45的汽车汽修\汽车维修管理系统\Car.DBUtility\bin\Release\Car.DBUtility.dll
+D:\闲鱼\11-25 45的汽车汽修\汽车维修管理系统\Car.DBUtility\bin\Release\Car.DBUtility.pdb
+D:\闲鱼\11-25 45的汽车汽修\汽车维修管理系统\Car.DBUtility\bin\Release\Car.Common.dll
+D:\闲鱼\11-25 45的汽车汽修\汽车维修管理系统\Car.DBUtility\bin\Release\Car.Common.pdb
+D:\闲鱼\11-25 45的汽车汽修\汽车维修管理系统\Car.DBUtility\obj\Release\Car.DBUtility.csproj.AssemblyReference.cache
+D:\闲鱼\11-25 45的汽车汽修\汽车维修管理系统\Car.DBUtility\obj\Release\Car.DBUtility.csproj.CoreCompileInputs.cache
+D:\闲鱼\11-25 45的汽车汽修\汽车维修管理系统\Car.DBUtility\obj\Release\Car.DBUtility.csproj.CopyComplete
+D:\闲鱼\11-25 45的汽车汽修\汽车维修管理系统\Car.DBUtility\obj\Release\Car.DBUtility.dll
+D:\闲鱼\11-25 45的汽车汽修\汽车维修管理系统\Car.DBUtility\obj\Release\Car.DBUtility.pdb
+D:\2333331233\汽车维修管理系统\Car.DBUtility\bin\Release\Car.DBUtility.dll
+D:\2333331233\汽车维修管理系统\Car.DBUtility\bin\Release\Car.DBUtility.pdb
+D:\2333331233\汽车维修管理系统\Car.DBUtility\bin\Release\Car.Common.dll
+D:\2333331233\汽车维修管理系统\Car.DBUtility\bin\Release\Car.Common.pdb
+D:\2333331233\汽车维修管理系统\Car.DBUtility\obj\Release\Car.DBUtility.csproj.AssemblyReference.cache
+D:\2333331233\汽车维修管理系统\Car.DBUtility\obj\Release\Car.DBUtility.csproj.CoreCompileInputs.cache
+D:\2333331233\汽车维修管理系统\Car.DBUtility\obj\Release\Car.DBUt.FFDB89A7.Up2Date
+D:\2333331233\汽车维修管理系统\Car.DBUtility\obj\Release\Car.DBUtility.dll
+D:\2333331233\汽车维修管理系统\Car.DBUtility\obj\Release\Car.DBUtility.pdb
+D:\2433331215\汽车维修管理系统\Car.DBUtility\bin\Release\Car.DBUtility.dll
+D:\2433331215\汽车维修管理系统\Car.DBUtility\bin\Release\Car.DBUtility.pdb
+D:\2433331215\汽车维修管理系统\Car.DBUtility\bin\Release\Car.Common.dll
+D:\2433331215\汽车维修管理系统\Car.DBUtility\bin\Release\Car.Common.pdb
+D:\2433331215\汽车维修管理系统\Car.DBUtility\obj\Release\Car.DBUtility.csproj.AssemblyReference.cache
+D:\2433331215\汽车维修管理系统\Car.DBUtility\obj\Release\Car.DBUtility.csproj.CoreCompileInputs.cache
+D:\2433331215\汽车维修管理系统\Car.DBUtility\obj\Release\Car.DBUt.FFDB89A7.Up2Date
+D:\2433331215\汽车维修管理系统\Car.DBUtility\obj\Release\Car.DBUtility.dll
+D:\2433331215\汽车维修管理系统\Car.DBUtility\obj\Release\Car.DBUtility.pdb

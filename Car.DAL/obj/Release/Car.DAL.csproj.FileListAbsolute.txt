@@ -1,0 +1,61 @@
+F:\临时\汽车美容维修服务门店销售管理系统\carservice\Car.DAL\bin\Release\Car.DAL.dll
+F:\临时\汽车美容维修服务门店销售管理系统\carservice\Car.DAL\bin\Release\Car.DAL.pdb
+F:\临时\汽车美容维修服务门店销售管理系统\carservice\Car.DAL\bin\Release\Car.Common.dll
+F:\临时\汽车美容维修服务门店销售管理系统\carservice\Car.DAL\bin\Release\Car.DBUtility.dll
+F:\临时\汽车美容维修服务门店销售管理系统\carservice\Car.DAL\bin\Release\Car.Model.dll
+F:\临时\汽车美容维修服务门店销售管理系统\carservice\Car.DAL\bin\Release\Car.Common.pdb
+F:\临时\汽车美容维修服务门店销售管理系统\carservice\Car.DAL\bin\Release\Car.DBUtility.pdb
+F:\临时\汽车美容维修服务门店销售管理系统\carservice\Car.DAL\bin\Release\Car.Model.pdb
+F:\临时\汽车美容维修服务门店销售管理系统\carservice\Car.DAL\obj\Release\Car.DAL.csprojResolveAssemblyReference.cache
+F:\临时\汽车美容维修服务门店销售管理系统\carservice\Car.DAL\obj\Release\Car.DAL.dll
+F:\临时\汽车美容维修服务门店销售管理系统\carservice\Car.DAL\obj\Release\Car.DAL.pdb
+F:\临时\汽车美容维修服务门店销售管理系统\src\Car.DAL\bin\Release\Car.DAL.dll
+F:\临时\汽车美容维修服务门店销售管理系统\src\Car.DAL\bin\Release\Car.DAL.pdb
+F:\临时\汽车美容维修服务门店销售管理系统\src\Car.DAL\bin\Release\Car.Common.dll
+F:\临时\汽车美容维修服务门店销售管理系统\src\Car.DAL\bin\Release\Car.DBUtility.dll
+F:\临时\汽车美容维修服务门店销售管理系统\src\Car.DAL\bin\Release\Car.Model.dll
+F:\临时\汽车美容维修服务门店销售管理系统\src\Car.DAL\bin\Release\Car.Common.pdb
+F:\临时\汽车美容维修服务门店销售管理系统\src\Car.DAL\bin\Release\Car.DBUtility.pdb
+F:\临时\汽车美容维修服务门店销售管理系统\src\Car.DAL\bin\Release\Car.Model.pdb
+F:\临时\汽车美容维修服务门店销售管理系统\src\Car.DAL\obj\Release\Car.DAL.csprojResolveAssemblyReference.cache
+F:\临时\汽车美容维修服务门店销售管理系统\src\Car.DAL\obj\Release\Car.DAL.dll
+F:\临时\汽车美容维修服务门店销售管理系统\src\Car.DAL\obj\Release\Car.DAL.pdb
+D:\闲鱼\11-25 45的汽车汽修\汽车维修管理系统\Car.DAL\bin\Release\Car.DAL.dll
+D:\闲鱼\11-25 45的汽车汽修\汽车维修管理系统\Car.DAL\bin\Release\Car.DAL.pdb
+D:\闲鱼\11-25 45的汽车汽修\汽车维修管理系统\Car.DAL\bin\Release\Car.Common.dll
+D:\闲鱼\11-25 45的汽车汽修\汽车维修管理系统\Car.DAL\bin\Release\Car.DBUtility.dll
+D:\闲鱼\11-25 45的汽车汽修\汽车维修管理系统\Car.DAL\bin\Release\Car.Model.dll
+D:\闲鱼\11-25 45的汽车汽修\汽车维修管理系统\Car.DAL\bin\Release\Car.Common.pdb
+D:\闲鱼\11-25 45的汽车汽修\汽车维修管理系统\Car.DAL\bin\Release\Car.DBUtility.pdb
+D:\闲鱼\11-25 45的汽车汽修\汽车维修管理系统\Car.DAL\bin\Release\Car.Model.pdb
+D:\闲鱼\11-25 45的汽车汽修\汽车维修管理系统\Car.DAL\obj\Release\Car.DAL.csproj.AssemblyReference.cache
+D:\闲鱼\11-25 45的汽车汽修\汽车维修管理系统\Car.DAL\obj\Release\Car.DAL.csproj.CoreCompileInputs.cache
+D:\闲鱼\11-25 45的汽车汽修\汽车维修管理系统\Car.DAL\obj\Release\Car.DAL.csproj.CopyComplete
+D:\闲鱼\11-25 45的汽车汽修\汽车维修管理系统\Car.DAL\obj\Release\Car.DAL.dll
+D:\闲鱼\11-25 45的汽车汽修\汽车维修管理系统\Car.DAL\obj\Release\Car.DAL.pdb
+D:\2333331233\汽车维修管理系统\Car.DAL\bin\Release\Car.DAL.dll
+D:\2333331233\汽车维修管理系统\Car.DAL\bin\Release\Car.DAL.pdb
+D:\2333331233\汽车维修管理系统\Car.DAL\bin\Release\Car.Common.dll
+D:\2333331233\汽车维修管理系统\Car.DAL\bin\Release\Car.DBUtility.dll
+D:\2333331233\汽车维修管理系统\Car.DAL\bin\Release\Car.Model.dll
+D:\2333331233\汽车维修管理系统\Car.DAL\bin\Release\Car.Common.pdb
+D:\2333331233\汽车维修管理系统\Car.DAL\bin\Release\Car.DBUtility.pdb
+D:\2333331233\汽车维修管理系统\Car.DAL\bin\Release\Car.Model.pdb
+D:\2333331233\汽车维修管理系统\Car.DAL\obj\Release\Car.DAL.csproj.AssemblyReference.cache
+D:\2333331233\汽车维修管理系统\Car.DAL\obj\Release\Car.DAL.csproj.CoreCompileInputs.cache
+D:\2333331233\汽车维修管理系统\Car.DAL\obj\Release\Car.DAL.csproj.Up2Date
+D:\2333331233\汽车维修管理系统\Car.DAL\obj\Release\Car.DAL.dll
+D:\2333331233\汽车维修管理系统\Car.DAL\obj\Release\Car.DAL.pdb
+D:\2433331215\汽车维修管理系统\Car.DAL\bin\Release\Car.DAL.dll
+D:\2433331215\汽车维修管理系统\Car.DAL\bin\Release\Car.DAL.pdb
+D:\2433331215\汽车维修管理系统\Car.DAL\bin\Release\Car.Common.dll
+D:\2433331215\汽车维修管理系统\Car.DAL\bin\Release\Car.DBUtility.dll
+D:\2433331215\汽车维修管理系统\Car.DAL\bin\Release\Car.Model.dll
+D:\2433331215\汽车维修管理系统\Car.DAL\bin\Release\Car.Common.pdb
+D:\2433331215\汽车维修管理系统\Car.DAL\bin\Release\Car.DBUtility.pdb
+D:\2433331215\汽车维修管理系统\Car.DAL\bin\Release\Car.Model.pdb
+D:\2433331215\汽车维修管理系统\Car.DAL\obj\Release\Car.DAL.csproj.AssemblyReference.cache
+D:\2433331215\汽车维修管理系统\Car.DAL\obj\Release\Car.DAL.csproj.CoreCompileInputs.cache
+D:\2433331215\汽车维修管理系统\Car.DAL\obj\Release\Car.DAL.csproj.Up2Date
+D:\2433331215\汽车维修管理系统\Car.DAL\obj\Release\Car.DAL.dll
+D:\2433331215\汽车维修管理系统\Car.DAL\obj\Release\Car.DAL.pdb

@@ -1,0 +1,59 @@
+.ac_results {
+	padding: 0px;
+	border: 1px solid black;
+	background-color: white;
+	overflow: hidden;
+	z-index: 99998;
+}
+
+.ac_results ul {
+	width: 100%;
+	list-style-position: outside;
+	list-style: none;
+	padding: 0;
+	margin: 0;
+	background-image:url(../images/ac_results.jpg);
+	background-repeat: repeat-x;
+	background-position: left top;	
+}
+
+.ac_results li {
+	margin: 0px;
+	cursor: default;
+	display: block;
+	font-size: 12px;
+	/* 
+	it is very important, if line-height not setted or setted 
+	in relative units scroll will be broken in firefox
+	*/
+	line-height: 18px;
+	overflow: hidden;
+	padding-top: 2px;
+	padding-right: 5px;
+	padding-bottom: 2px;
+	padding-left: 10px;
+	font-family: menu;
+	color: #5C3333;
+}
+
+.ac_loading {
+	background: white url('indicator.gif') right center no-repeat;
+}
+
+.ac_odd {
+	background-color: #eee;
+}
+
+.ac_over{
+	width:386px;
+	height:18px;
+	color: #D07460;
+	border: 1px solid #FBCB09;
+	background-repeat: repeat;
+	background-image: url(../images/ac_over.jpg);
+	text-align:left;
+	position: relative;
+	left: 2px;
+	cursor: default;
+	background-position: left top;
+}
